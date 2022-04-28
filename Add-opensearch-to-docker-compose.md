@@ -27,10 +27,17 @@
       - 9600:9600 # required for Performance Analyzer
 ```
 
-Add volume to 
+Add volume
 
 ```
 volumes:
    ...
   opensearch:
+```
+
+Add environment
+```
+    environment:
+      ...
+      OPENSEARCH_URL: http://opensearch:9200
 ```
